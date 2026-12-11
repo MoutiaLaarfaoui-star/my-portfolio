@@ -24,4 +24,4 @@ Contact submissions use a prefilled mailto: message addressed to moutialaarfaoui
 
 The `Deploy portfolio to GitHub Pages` workflow builds and deploys the static export whenever you push to `main`.
 
-In the repository settings, open **Pages** and set **Build and deployment → Source** to **GitHub Actions**. The portfolio will be published at `https://moutialaarfaoui-star.github.io/my-portfolio/`.
+In the repository settings, open **Pages** and set **Build and deployment → Source** to **GitHub Actions**. The portfolio will be published at `https://moutialaarfaoui-star.github.io/portfolio/`.

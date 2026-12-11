@@ -1,4 +1,4 @@
-﻿name: Deploy portfolio to GitHub Pages
+name: Deploy portfolio to GitHub Pages
 
 on:
   push:
@@ -34,7 +34,7 @@ jobs:
       - name: Build static site
         run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: /my-portfolio
+          NEXT_PUBLIC_BASE_PATH: /portfolio
       - name: Keep Next.js assets from being ignored by Jekyll
         run: touch out/.nojekyll
       - name: Configure GitHub Pages
