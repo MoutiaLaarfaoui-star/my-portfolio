@@ -19,3 +19,9 @@ Open http://localhost:3000.
 
 
 Contact submissions use a prefilled mailto: message addressed to moutialaarfaoui@gmail.com. Visitors need a configured email app to send it.
+
+## Deploy to GitHub Pages
+
+The `Deploy portfolio to GitHub Pages` workflow builds and deploys the static export whenever you push to `main`.
+
+In the repository settings, open **Pages** and set **Build and deployment → Source** to **GitHub Actions**. The portfolio will be published at `https://moutialaarfaoui-star.github.io/my-portfolio/`.
