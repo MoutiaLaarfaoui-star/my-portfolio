@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme inline { --color-ink: #070a11; --color-paper: #f3f4f1; --color-electric: #58a6ff; --font-sans: Arial, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { margin: 0; background: #070a11; color: #f3f4f1; font-family: Arial, Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+::selection { background: #58a6ff; color: #070a11; }
+.grain { background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.19'/%3E%3C/svg%3E"); }
+.outline-text { -webkit-text-stroke: 1px #777d86; color: transparent; }
+.portrait-cutout { filter: drop-shadow(0 24px 80px rgba(72, 153, 255, .24)); }
+
+.blue-cursor-glow { border: 1px solid rgba(113, 184, 255, .8); background: rgba(70, 151, 255, .12); box-shadow: 0 0 18px 5px rgba(64, 148, 255, .4), inset 0 0 12px rgba(121, 190, 255, .24); backdrop-filter: blur(2px); }
+@media (hover: hover) and (pointer: fine) { body.blue-cursor-active, body.blue-cursor-active a, body.blue-cursor-active button, body.blue-cursor-active [role="button"] { cursor: none !important; } }
